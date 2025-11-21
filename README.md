@@ -264,16 +264,12 @@ See [Supabase Setup Guide](SUPABASE_SETUP.md) for detailed instructions.
 - Supabase 2.4+
 
 ## Developers
-- Vipul Vinod Deshmukh
-- Vinayraj Singh Chouhan
 - Ayush Singh
 
 ## License
 IT License
 
 Copyright (c) 2025 
-Vipul Vinod Deshmukh
-Vinayraj Singh Chouhan
 Ayush Singh
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -293,10 +289,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-## Support
 
-For issues or questions:
-1. Check the [Supabase Setup Guide](SUPABASE_SETUP.md)
-2. Review the [Troubleshooting](#troubleshooting) section
-3. Run `python scripts/verify_setup.py` for diagnostics
-4. Check Supabase documentation: https://supabase.com/docs
